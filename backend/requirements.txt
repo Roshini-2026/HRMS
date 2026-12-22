@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+beanie
+python-dotenv
+bcrypt
+python-jose[cryptography]
+email-validator
+pandas
+openpyxl
